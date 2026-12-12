@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Sensitive session data (NEVER commit this)
+tpt-session.json
+
+# Generated purchase lists & progress logs
+download-items.json
+download-links.txt
+completed.txt
+test-links.txt
+
+# Downloaded files
+downloads/
