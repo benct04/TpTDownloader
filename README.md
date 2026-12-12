@@ -14,8 +14,8 @@ A Playwright automation tool to collect and bulk-download your purchased resourc
 ## Setup
 1. Clone this repository and navigate into the folder:
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git)
-   cd YOUR-REPO-NAME
+   git clone https://github.com/benct04/TpTDownloader.git
+   cd TpTDownloader
    ```
 2. Install dependencies and Playwright's Chromium browser:
    ```bash
